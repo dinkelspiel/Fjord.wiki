@@ -1,7 +1,6 @@
 Namespace: **Fjord.Modules.Graphics**
 
 ## Drawing Primitives
-
 Class: **draw**
 
 Rectangle:
