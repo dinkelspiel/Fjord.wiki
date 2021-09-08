@@ -1,4 +1,4 @@
-## Namespace: **Fjord.Modules.Graphics**
+Namespace: **Fjord.Modules.Graphics**
 
 ## Drawing Primitives
 
