@@ -25,8 +25,8 @@ Circle:
   This example draws a white circle in the top left of the screen with a border radius of 50.<br/>
 
 * Quarter: <br/>
-  `void quarter(IntPtr renderer, int x, int y, int radius, byte r, byte g, byte b, byte a, int side)`
+  `void quarter(IntPtr renderer, int x, int y, int radius, byte r, byte g, byte b, byte a, int side)`<br/> 
   Example: <br/>
   `draw.circle(game_manager.renderer, 50, 50, 50, 255, 255, 255, 255, 1)`<br/>
-  This example draws a white 1/4 circle with the top left quarter showing at the top left of the window.
+  This example draws a white 1/4 circle with the top left quarter showing at the top left of the window.<br/> 
 
