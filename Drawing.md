@@ -2,6 +2,8 @@ Namespace: **Fjord.Modules.Graphics**
 
 ## Drawing Primitives
 
+Class: **draw**
+
 Rectangle:
 * Rectangle: <br/> 
   `void rect(IntPtr renderer, SDL.SDL_Rect rect, byte r, byte g, byte b, byte a, bool fill, bool relative = false)`<br/>
