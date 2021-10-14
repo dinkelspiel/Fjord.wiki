@@ -24,7 +24,7 @@ dotnet run
 
 It should print "Hello World!" if not you have done something incorrectly.
 
-Now copy the bin/Debug/net6.0/ folder contents into the bin/Debug/net6.0/ folder and copy the `resources` folder from the Fjord repository and copy it into your new project.
+Now copy the bin/Debug/net6.0/ folder contents from the Fjord build into the bin/Debug/net6.0/ folder and copy the `resources` folder from the Fjord repository and copy it into your new project.
 Now add 
 ```
   <ItemGroup>
