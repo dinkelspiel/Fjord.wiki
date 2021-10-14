@@ -7,6 +7,7 @@
 Launch your terminal emulator of choice in an empty folder and run 
 ```
 git clone https://github.com/willmexe/Fjord.git &&
+cd Fjord && 
 git submodule init && 
 git submodule update &&
 dotnet restore &&
