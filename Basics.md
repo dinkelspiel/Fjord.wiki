@@ -1,4 +1,6 @@
-## Initialization
+# Initialization
+
+## Build it yourself
 
 ### Build Fjord
 
@@ -33,7 +35,36 @@ Now add
     </Reference>
   </ItemGroup>
 ```
-to your .csproj and now it's for the game logic.
+to your .csproj and now it's for the game logic. (Located under "Basic Game Logic") 
+
+## Using Nuget
+
+Launch your terminal emulator of choice in an empty folder and run
+```
+dotnet new console &&
+dotnet run
+```
+
+Install the `Fjord` Nuget package using the `Nuget Package Manager` in Visual Studio Code or by adding a Nuget package to your solution in Visual Studio.
+
+<details>
+  <summary>Now install all these dlls and put them in your `bin/Debug/net6.0/` directory:</summary>
+    <ol>
+        <li>SDL2</li>
+        <li>SDL2_Image</li>
+        <li>SDL2_Mixer</li>
+        <li>SDL2_TTF</li>
+        <li>libfreetype-6</li>
+        <li>libpng16</li>
+        <li>libtiff-5</li>
+        <li>libwebp-7</li>
+    </ol>
+</details>
+
+Now it's the game logic. (Located under "Basic Game Logic") 
+
+## Basic game logic
+
 The most basic game logic is: 
 ```cs
 using Fjord;
@@ -94,7 +125,7 @@ so copy this into your `program.cs` file and now you should be good to go.
 
 If you run the project now it should open with a dark gray color and now your set!
 
-### Understanding Resources
+## Understanding Resources
 
 The second part is the resources
 
