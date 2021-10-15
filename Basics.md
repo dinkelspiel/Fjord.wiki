@@ -2,6 +2,13 @@
 
 ## Build it yourself
 
+### Install SDL2
+
+[SDL2](https://www.libsdl.org/release/SDL2-2.0.16-win32-x64.zip)
+[SDL2_Image](https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.5-win32-x64.zip)
+[SDL2_TTF](https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.15-win32-x64.zip)
+[SDL2_Mixer](https://www.libsdl.org/projects/SDL_mixer/release/SDL2_mixer-2.0.4-win32-x64.zip)
+
 ### Build Fjord
 
 (Make sure you have .NET 6.0 installed)
@@ -12,7 +19,13 @@ git clone https://github.com/willmexe/Fjord.git &&
 cd Fjord && 
 git submodule init && 
 git submodule update &&
-dotnet restore &&
+dotnet restore
+```
+
+Now drag in the dlls from the SDL installs into `bin/Debug/net6.0`.
+
+Now run 
+```
 dotnet build
 ```
 
@@ -26,7 +39,7 @@ dotnet run
 
 It should print "Hello World!" if not you have done something incorrectly.
 
-Now copy the bin/Debug/net6.0/ folder contents from the Fjord build into the bin/Debug/net6.0/ folder and copy the `resources` folder from the Fjord repository and copy it into your new project.
+Now copy the bin/Debug/net6.0/ folder contents from the Fjord build into the bin/Debug/net6.0/ folder and copy the `resources` folder from the Fjord repository and copy it into your new project. (Including the SDL2 dlls)
 Now add 
 ```
   <ItemGroup>
@@ -46,20 +59,7 @@ dotnet run
 ```
 
 Install the `Fjord` Nuget package using the `Nuget Package Manager` in Visual Studio Code or by adding a Nuget package to your solution in Visual Studio.
-
-<details>
-  <summary>Now install all these dlls and put them in your `bin/Debug/net6.0/` directory:</summary>
-    <ol>
-        <li>SDL2</li>
-        <li>SDL2_Image</li>
-        <li>SDL2_Mixer</li>
-        <li>SDL2_TTF</li>
-        <li>libfreetype-6</li>
-        <li>libpng16</li>
-        <li>libtiff-5</li>
-        <li>libwebp-7</li>
-    </ol>
-</details>
+Also drag in the SDL2 dlls from the `Install SDL2` chapter into `bin/Debug/net6.0/`.
 
 Now it's the game logic. (Located under "Basic Game Logic") 
 
