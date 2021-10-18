@@ -1,13 +1,13 @@
 # Initialization
 
-## Build it yourself
-
-### Install SDL2
+## Install SDL2
 
 [SDL2](https://www.libsdl.org/release/SDL2-2.0.16-win32-x64.zip)
 [SDL2_Image](https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.5-win32-x64.zip)
 [SDL2_TTF](https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.15-win32-x64.zip)
 [SDL2_Mixer](https://www.libsdl.org/projects/SDL_mixer/release/SDL2_mixer-2.0.4-win32-x64.zip)
+
+## Build it yourself
 
 ### Build Fjord
 
