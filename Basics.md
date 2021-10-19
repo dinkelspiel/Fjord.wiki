@@ -115,8 +115,8 @@ namespace Template_Game {
         {
             // Function that starts game
             // The parameter should be your start scene
-            game_manager.set_resource_folder("resources");
-            game_manager.run(new game());
+            game.set_resource_folder("resources");
+            game.run(new game());
         }
     }
 }
@@ -129,7 +129,7 @@ If you run the project now it should open with a dark gray color and now your se
 
 The second part is the resources
 
-The resource folder is specified with `game_manager.set_resource_folder(string folder);`.
+The resource folder is specified with `game.set_resource_folder(string folder);`.
 Resources are kept in your specified resource folder.
 
 Assetpacks have a structure of:
@@ -138,4 +138,4 @@ Assetpacks have a structure of:
 * `[asset_pack]/data/lang/` for language files
 * `[asset_pack]/data/tilemaps/` for tilemaps
 
-Assetpacks are loaded using the `game_manager.set_asset_pack(string asset_pack);` function.
+Assetpacks are loaded using the `game.set_asset_pack(string asset_pack);` function.
