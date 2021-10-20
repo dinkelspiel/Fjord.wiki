@@ -102,7 +102,7 @@ namespace Template_Game {
 
         public override void update()
         {
-            base.update();
+
         }
 
         // Render method
@@ -110,7 +110,7 @@ namespace Template_Game {
 
         public override void render()
         {
-            base.render();
+
         }
     }
 
