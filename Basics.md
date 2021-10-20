@@ -11,7 +11,7 @@
 
 ### Ubuntu
 
-`sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libsdl2-mixer-dev
+`sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libsdl2-mixer-dev`
 
 ## Build it yourself
 
@@ -28,7 +28,8 @@ git submodule update &&
 dotnet restore
 ```
 
-Now drag in the dlls from the SDL installs into `bin/Debug/net6.0`.
+Now drag in the dlls from the SDL installs into `bin/Debug/net6.0` if you are on Windows. 
+If you are on Ubuntu then the dependencies are already in path.
 
 Now run 
 ```
@@ -65,7 +66,7 @@ dotnet run
 ```
 
 Install the `Fjord` Nuget package using the `Nuget Package Manager` in Visual Studio Code or by adding a Nuget package to your solution in Visual Studio.
-Also drag in the SDL2 dlls from the `Install SDL2` chapter into `bin/Debug/net6.0/`.
+Also drag in the SDL2 dlls from the `Install SDL2` chapter into `bin/Debug/net6.0/` if you are on Windows.
 
 Now it's the game logic. (Located under "Basic Game Logic") 
 
