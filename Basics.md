@@ -98,7 +98,7 @@ namespace Template_Game {
             if(!scene_handler.get_scene("game-template")) {
 
                 // Add all scenes
-                scene_handler.add_scene("game-template", new game());
+                scene_handler.add_scene("game-template", new main());
 
                 // Load the first scene this can later be called in any file as for example a win condition to switch scene.
                 scene_handler.load_scene("game-template");
@@ -131,7 +131,7 @@ namespace Template_Game {
             // Function that starts game
             // The parameter should be your start scene
             game.set_resource_folder("resources");
-            game.run(new game());
+            game.run(new main());
         }
     }
 }
