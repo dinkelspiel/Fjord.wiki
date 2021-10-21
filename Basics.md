@@ -13,6 +13,10 @@
 
 `sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libsdl2-mixer-dev`
 
+### Arch Linux
+
+`sudo pacman -S sdl2 sdl2_image sdl2_ttf sdl2_mixer`
+
 ## Using DLLs
 
 #### Build Fjord
