@@ -13,9 +13,9 @@
 
 `sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libsdl2-mixer-dev`
 
-## Build it yourself
+## Using DLLs
 
-### Build Fjord
+#### Build Fjord
 
 (Make sure you have .NET 6.0 installed)
 
@@ -35,6 +35,10 @@ Now run
 ```
 dotnet build
 ```
+
+#### Download Fjord
+
+If you don't want to build Fjord then you can always get the same dll from the releases tab on the github.
 
 ### Setup project
 
