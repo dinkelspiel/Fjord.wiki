@@ -88,7 +88,7 @@ using Fjord.Modules.Game;
 namespace Template_Game {
     // Scene class this is where your game is 
 
-    public class game : scene
+    public class main : scene
     {
         public override void on_load()
         {
