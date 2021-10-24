@@ -76,7 +76,7 @@ dotnet run
 Install the `Fjord` Nuget package using the `Nuget Package Manager` in Visual Studio Code or by adding a Nuget package to your solution in Visual Studio.
 Also drag in the SDL2 dlls from the `Install SDL2` chapter into `bin/Debug/net6.0/` if you are on Windows.
 
-**NOTE: If the version specified in Github is for example v1.0.7b it is v1.0.7.1 in Nuget because Nuget doesn't support chars in the versions.**
+**NOTE: If the version specified in Github is for example v1.0.7b then it is v1.0.7.1 in Nuget because Nuget doesn't support chars in the versions.**
 
 Now it's the game logic. (Located under "Basic Game Logic") 
 
