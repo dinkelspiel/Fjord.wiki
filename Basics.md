@@ -29,14 +29,7 @@ git clone https://github.com/willmexe/Fjord.git &&
 cd Fjord && 
 git submodule init && 
 git submodule update &&
-dotnet restore
-```
-
-Now drag in the dlls from the SDL installs into `bin/Debug/net6.0` if you are on Windows. 
-If you are on Ubuntu then the dependencies are already in path.
-
-Now run 
-```
+dotnet restore &&
 dotnet build
 ```
 
