@@ -144,6 +144,7 @@ Resources are kept in your specified resource folder.
 
 Assetpacks have a structure of:
 * `[asset_pack]/assets/images/` for images
+* `[asset_pack]/assets/sounds/` for sounds
 * `[asset_pack]/assets/fonts/` for fonts
 * `[asset_pack]/data/lang/` for language files
 * `[asset_pack]/data/tilemaps/` for tilemaps
