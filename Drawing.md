@@ -129,7 +129,7 @@ void text(V2 position, string font_id, int font_size, string text, V4 color)
 text(new V2(0, 0), "Sans", 24, "Hello World!", new V4(255, 0, 0, 255))
 ```
 
-This example will draw a red "Hello World!" with the ttf font 'Sans' from the assets folder with the font size 24 at (0, 0).
+This example will draw a red "Hello World!" with the ttf font 'Sans' from the assets/fonts folder with the font size 24 at (0, 0).
 
 ### **Get_Text_Texture**
 #### Function
@@ -142,7 +142,7 @@ IntPtr get_text_texture(string font_id, string text, V4 color)
 IntPtr hello_world_texture = draw.get_text_texture("Sans", "Hello World!", new V4(255, 0, 0, 255))
 ```
 
-This example will return a red "Hello World!" with the ttf font 'Sans' from the assets folder texture.
+This example will return a red "Hello World!" with the ttf font 'Sans' from the assets/fonts folder texture.
 
 ### **Get_Text_Rect**
 #### Function
@@ -156,7 +156,7 @@ V4 hello_world_rect = draw.get_texture_rect(new V2(0, 0), "Sans", 24, "Hello Wor
 ```
 
 This example will return the rectangle for a "Hello World!" with the
-ttf font 'Sans' from the assets folder with a font size of 24 at (0, 0).
+ttf font 'Sans' from the assets/fonts folder with a font size of 24 at (0, 0).
 
 ### **Load_Font**
 #### Function
@@ -169,5 +169,4 @@ void load_font(string font_id)
 load_font("Sans")
 ```
 
-This example will preload a ttf font named 'Sans' from the assets
-directory.
+This example will preload a ttf font named 'Sans' from the assets/fonts directory.
