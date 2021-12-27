@@ -136,3 +136,107 @@ flip_type texture_fliptype = texture.get_fliptype()
 
 This example returns the fliptype of the texture.
 
+### **Set_Angle**
+#### Function
+```cs
+texture set_angle(double angle)
+```
+
+#### Example
+```cs
+texture.set_angle(90)
+```
+
+This example rotates the texture 90 degrees.
+
+### **Get_Angle**
+#### Function
+```cs
+texture get_angle(double angle)
+```
+
+#### Example
+```cs
+double texture_angle = texture.get_angle()
+```
+
+This example returns the texture angle.
+
+### **Set_Alpha**
+#### Function
+```cs
+texture set_alpha(int alpha)
+```
+
+#### Example
+```cs
+texture.set_alpha(100)
+```
+
+This example will make the texture semi-transparent.
+
+### **Get_Alpha**
+#### Function
+```cs
+int get_alpha()
+```
+
+#### Example
+```cs
+int texture_alpha = texture.get_alpha()
+```
+
+This example returns the texture alpha.
+
+### **Set_Depth**
+#### Function
+```cs
+texture set_depth(int depth)
+```
+
+#### Example
+```cs
+texture.set_depth(20)
+```
+
+This example sets the draw depth of the texture. 
+Higher is closer the the camera.
+
+### **Get_Depth**
+#### Function
+```cs
+int get_depth()
+```
+
+#### Example
+```cs
+int texture_depth = texture.get_depth()
+```
+
+This example returns the texture depth.
+
+### **Get_Size**
+#### Function
+```cs
+V2 get_size()
+```
+
+#### Example
+```cs
+V2 texture_size = texture.get_size()
+```
+
+This example returns the scaled texture size with the texture scaling. Eg. the size it will be drawn as to the screen.
+
+### **Get_Texture_Size**
+#### Function
+```cs
+V2 get_texture_size()
+```
+
+#### Example
+```cs
+V2 texture_texture_size = texture.get_texture_size()
+```
+
+This example returns the raw size of the texture without scaling.
