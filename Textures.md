@@ -2,7 +2,7 @@ Namespace: **Fjord.Modules.Graphics**
 
 class: **texture**
 ## Texture
-*# NOTE: Any method that returns the texture class returns itself for method chaining!
+**NOTE: Any method that returns the texture class returns itself for method chaining!**
 
 ### **Set_Texture**  
 * **Function**
