@@ -46,6 +46,16 @@ cd FjordTemplate &&
 dotnet run
 ```
 
+or if you want to use your own dll add
+```
+  <ItemGroup>
+    <Reference Include="Fjord">
+      <HintPath>bin/Debug/net6.0/Fjord.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+```
+to your .csproj this will load the dll if put in the ./bin/Debug/net6.0/ directory
+
 Now you have a functioning Fjord project!
 
 ## Understanding Resources
