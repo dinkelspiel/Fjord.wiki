@@ -17,6 +17,10 @@
 
 `sudo pacman -S sdl2 sdl2_image sdl2_ttf sdl2_mixer`
 
+### MacOS (Homebrew)
+
+`brew install sdl2 sdl2_image sdl2_ttf sdl2_mixer`
+
 ## Using DLLs
 
 #### Build Fjord
@@ -32,10 +36,6 @@ git submodule update &&
 dotnet restore &&
 dotnet build
 ```
-
-#### Download Fjord
-
-If you don't want to build Fjord then you can always get the same dll from the releases tab on the github.
 
 ### Setup project
 

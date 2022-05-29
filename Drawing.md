@@ -6,14 +6,14 @@ class: **draw**
 ### **Rectangle**  
 * **Function**
 ```cs  
-void rect(V4 rect, V4 color, bool fill=true, int border_radius=0)  
+void rect(V4 rect, V4 color, bool fill=true, int border_radius=0, int depth=0, draw_origin origin=draw_origin.CENTER)  
 ```  
 * **Example**
 ```cs
-rect(new V4(0, 0, 100, 100), new V4(255, 0, 0, 255), true, 10)
+rect(new V4(0, 0, 100, 100), new V4(255, 0, 0, 255), true, 10, 0, draw_origin.TOP_LEFT)
 ```  
 
-This **Example** will draw a filled red rectangle at (0, 0) with a width of 100 and a height of 100 with the border radius 10.   
+This **Example** will draw a filled red rectangle at (0, 0) with a width of 100 and a height of 100 with the border radius 10 at a depth of 0 with an anchor point at the top left corner.
 
 ### **Circle**
 * **Function**
